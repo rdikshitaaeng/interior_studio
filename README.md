@@ -1,2 +1,2 @@
 # interior_studio
-portfolio site of  interior designer
+DR Interior Studio - Live Website
